@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Tools Hub</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #fbd3e9, #bbd2c5);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1200px;
+        background: rgba(255, 255, 255, 0.85);
+        border-radius: 20px;
+        padding: 30px;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+        text-align: center;
+        color: #444;
+        margin-bottom: 30px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+    }
+
+    button {
+        padding: 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 15px;
+        cursor: pointer;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        color: #333;
+        transition: all 0.3s ease;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    button:hover {
+        transform: translateY(-5px) scale(1.03);
+        box-shadow: 0 15px 25px rgba(0,0,0,0.25);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🌟 AI Tools Dashboard 🌟</h1>
+
+    <div class="grid">
+        <button onclick="openTool('chat')">💬 AI Chat</button>
+        <button onclick="openTool('image')">🎨 Image Generator</button>
+        <button onclick="openTool('voice')">🎤 Voice AI</button>
+        <button onclick="openTool('code')">💻 Code Assistant</button>
+        <button onclick="openTool('video')">🎬 Video AI</button>
+        <button onclick="openTool('music')">🎵 Music AI</button>
+        <button onclick="openTool('data')">📊 Data Analyzer</button>
+        <button onclick="openTool('translate')">🌍 Translator</button>
+    </div>
+</div>
+
+<script>
+function openTool(toolName) {
+    alert("Opening " + toolName + " tool...");
+    // Later you can redirect:
+    // window.location.href = toolName + ".html";
+}
+</script>
+
+</body>
+</html>
